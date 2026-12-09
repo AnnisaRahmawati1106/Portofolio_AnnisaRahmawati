@@ -1,0 +1,61 @@
+DESKRIPSI PROJECT PERSONAL PORTFOLIO
+ANNISA RAHMAWATI
+===================================
+
+1. TUJUAN PROJECT
+Project ini bertujuan membangun website Personal Portfolio sebagai media untuk memperkenalkan identitas, latar belakang pendidikan, keterampilan, dan hasil karya. Website membantu pengunjung mengenali kemampuan pemilik portfolio serta mencoba beberapa aplikasi yang telah dibuat.
+
+2. STRUKTUR WEBSITE
+Website portfolio memiliki bagian berikut:
+- Home: menampilkan nama, status sebagai mahasiswa Sistem Informasi, deskripsi singkat, dan foto profil.
+- About Me: menjelaskan latar belakang pendidikan dan minat pada teknologi informasi serta pengembangan website.
+- Skills: menampilkan HTML5, CSS3, Bootstrap 5, dan Web Design.
+- Portfolio/Projects: menampilkan lima karya yang dapat dibuka atau dicoba.
+- Contact: menampilkan informasi kontak dan formulir yang menyiapkan pesan melalui aplikasi email.
+- Footer: menampilkan identitas pemilik portfolio dan tahun secara otomatis.
+
+3. DAFTAR KARYA
+A. Festival Kreativitas Mahasiswa 2026
+Website ini menjadi project utama. Halaman yang tersedia meliputi:
+- Home untuk memperkenalkan festival.
+- Juri untuk menampilkan profil dan aspek penilaian.
+- Jadwal untuk menyampaikan agenda kegiatan.
+- Dokumentasi untuk menampilkan foto dan video.
+- Registrasi untuk simulasi pengisian formulir peserta.
+
+B. To-Do List
+Aplikasi ini membantu pengguna mencatat kegiatan, menandai kegiatan yang selesai, menghapus kegiatan, dan menghapus seluruh kegiatan yang telah selesai.
+
+C. Kalkulator Sederhana
+Aplikasi ini menjalankan operasi hitung dasar, yaitu penjumlahan, pengurangan, perkalian, dan pembagian.
+
+D. Konversi Suhu
+Aplikasi ini mengonversi nilai suhu antara Celsius, Fahrenheit, dan Kelvin.
+
+E. Catatan Pengeluaran
+Aplikasi ini mencatat nama dan jumlah pengeluaran, menampilkan daftar pengeluaran, menghitung total, dan menghapus catatan.
+
+4. TEKNOLOGI YANG DIGUNAKAN
+- HTML5: membangun struktur konten dan komponen halaman.
+- CSS3: mengatur warna, tipografi, jarak, tata letak, dan tampilan responsif.
+- JavaScript: mengatur interaksi, validasi sederhana, perhitungan, dan penyimpanan lokal.
+- Bootstrap 5: membantu membangun grid dan navigasi responsif pada website portfolio.
+
+5. PENERAPAN RESPONSIVE DESIGN
+Website menggunakan meta viewport, sistem grid Bootstrap, ukuran elemen fleksibel, dan media query CSS. Tata letak menyesuaikan ukuran layar desktop, tablet, dan telepon seluler. Navigasi utama juga menggunakan menu yang dapat dibuka pada layar kecil.
+
+6. CARA MENGUJI
+- Buka halaman utama dan periksa seluruh menu navigasi.
+- Ubah ukuran browser untuk memeriksa tampilan desktop dan mobile.
+- Buka project Festival Kreativitas Mahasiswa dan coba setiap halaman.
+- Pada To-Do List, tambahkan kegiatan, tandai selesai, lalu hapus kegiatan.
+- Pada Kalkulator, uji penjumlahan, pengurangan, perkalian, dan pembagian.
+- Pada Konversi Suhu, masukkan nilai dan ubah satuan asal serta tujuan.
+- Pada Catatan Pengeluaran, tambahkan beberapa catatan dan periksa totalnya.
+- Buka Contact dan periksa apakah tombol kirim menyiapkan pesan melalui aplikasi email.
+
+7. BATASAN IMPLEMENTASI
+Website ini merupakan project front-end. Formulir registrasi festival belum terhubung ke database atau server. Formulir kontak menggunakan mailto dan memerlukan aplikasi email pada perangkat. To-Do List dan Catatan Pengeluaran menggunakan localStorage sehingga data tersimpan pada browser yang sama.
+
+8. KESIMPULAN
+Website Personal Portfolio ini telah memuat bagian Home, About Me, Skills, Portfolio/Projects, Contact, dan Footer. Website menampilkan satu project website utama serta empat mini aplikasi, sehingga total terdapat lima karya. Implementasi menggunakan HTML5, CSS3, JavaScript, dan Bootstrap 5 serta mendukung tampilan responsif.
